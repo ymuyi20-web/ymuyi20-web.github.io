@@ -28,6 +28,50 @@ projects.research.downloads.push({url:'assets/research-carbon-nitrogen-v3.pptx',
 projects.qianjiang={"title": "Welcome to 潜江 · AI 城市影像", "tag": "城市系列 / AI视频", "video": "assets/qianjiang.mp4", "poster": "assets/qianjiang-poster.webp", "intro": "以潜江站、龙虾与城市街景为元素，制作带有奇幻反差的城市短片。", "problem": "通过地方辨识度与意外元素，让熟悉的城市日常产生新鲜感。", "delivery": "约50秒方形成片，城市地标、地方表达与AI创意角色结合。", "boundary": "AI创意画面，非真实拍摄或真实事件记录。"};
 projects.wuhan={"title": "Welcome to 武汉 · AI 城市影像", "tag": "城市系列 / AI视频", "video": "assets/wuhan.mp4", "poster": "assets/wuhan-poster.webp", "intro": "把武汉街头、过早与地方表达，组织成一段富有反差感的AI城市影像。", "problem": "通过地方辨识度与意外元素，让熟悉的城市日常产生新鲜感。", "delivery": "约50秒竖屏成片，包含街头场景、创意角色和字幕。", "boundary": "AI创意画面，非真实拍摄或真实事件记录。"};
 projects.rice={"title": "水稻的一生 · 农业科普视频", "tag": "农业科普 / 视频", "video": "assets/rice.mp4", "poster": "assets/rice-poster.webp", "intro": "从一碗米饭出发，跟随稻种的成长认识水稻的一生。", "problem": "让农业生长过程更容易被理解和记住。", "delivery": "约3分03秒竖屏科普成片，结合插画、角色、字幕与解说。", "boundary": "使用插画与动画表达农业知识，非实际生长过程的连续实拍记录。"};
+Object.assign(projects, {
+  "ziling-3d": {
+    "title": "子陵基地 · 三维布局预览",
+    "tag": "三维交互",
+    "image": "assets/ziling-3d-detail.webp",
+    "intro": "把试验地块、温室和办公区放进同一个可探索的三维场景。",
+    "problem": "平面图需要配合航拍和现场照片才能说明各区域的空间关系。",
+    "delivery": "依据航拍与现场照片建立基地模型，支持全场总览、常用视角与机器人漫游。",
+    "boundary": "用于空间布局展示。",
+    "url": "https://ymuyi20-web.github.io/ziling-base-3d/",
+    "link": "体验基地 3D"
+  },
+  "smart-hall": {
+    "title": "智慧农业大厅 · 三维导览",
+    "tag": "三维交互",
+    "image": "assets/smart-hall-detail.webp",
+    "intro": "在三维空间里预览展柜、展墙和参观动线。",
+    "problem": "在布展前，向参观者和项目团队展示设备摆放与空间关系。",
+    "delivery": "提供鸟瞰、入口漫游、自动导览和五类展柜近景。",
+    "boundary": "展示为线上三维预览。",
+    "url": "https://ymuyi20-web.github.io/smart-agriculture-hall/",
+    "link": "体验展厅导览"
+  },
+  "soil-hall": {
+    "title": "土壤肥料研究展示馆 · 三维建模",
+    "tag": "三维交互",
+    "image": "assets/soil-hall-detail.webp",
+    "intro": "把土壤沙盘、样品展柜和展板组织成可导览的空间。",
+    "problem": "把展项内容和空间布局放在一起，让人看清进馆后能看到什么。",
+    "delivery": "V7 导览包含入口、土壤沙盘、样品展柜、展板阅读与机器人视角。本页提供模型鸟瞰预览。",
+    "boundary": "画面取自 V7 三维模型。"
+  },
+  "field-report": {
+    "title": "东南大区 · 农化日报工具",
+    "tag": "业务工具 / 在线演示",
+    "image": "assets/field-report-detail.webp",
+    "intro": "把日报填报、工作台账和汇总简报接成一条流程。",
+    "problem": "微信群里的工作记录分散，整理成台账和汇总材料时需要重复录入。",
+    "delivery": "支持填写日报、查阅台账、生成汇总简报与导出。",
+    "boundary": "试填内容保存在当前浏览器。封面采用空白填报界面。",
+    "url": "https://ymuyi20-web.github.io/southeast-field-report-demo/",
+    "link": "体验日报工具"
+  }
+});
 const projectDialog=document.querySelector('#project-dialog');
 const contactDialog=document.querySelector('#contact-dialog');
 function showDialog(dialog){dialog.showModal();document.body.classList.add('modal-open');}
